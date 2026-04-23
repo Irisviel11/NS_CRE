@@ -1,0 +1,3 @@
+notes:
+  - "Weights are baked into normalization.py for version 1."
+  - "This file is reserved for future externalization of model coefficients."

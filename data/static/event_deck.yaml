@@ -1,0 +1,62 @@
+border_incident:
+  description: "A local border incident hardens rhetoric on both sides."
+  escalation: 3
+  fog_of_war: 1
+
+false_radar_alert:
+  description: "A false warning signal sharpens the tempo of decision-making."
+  escalation: 2
+  fog_of_war: 3
+
+ally_expresses_concern:
+  description: "A major ally urges restraint and public clarification."
+  global_alarm: 1
+  negotiation_window: true
+
+market_panic:
+  description: "Investors lose confidence and both governments feel fresh financial pressure."
+  civilian_pressure: 3
+  global_alarm: 2
+
+refugee_surge:
+  description: "Civilian flows begin to stress public confidence and regional diplomacy."
+  civilian_pressure: 4
+  global_alarm: 2
+
+communication_blackout:
+  description: "A communications blackout widens uncertainty and delays clarification."
+  fog_of_war: 4
+  escalation: 1
+
+ceasefire_proposal:
+  description: "A ceasefire channel opens through outside mediation."
+  negotiation_window: true
+  escalation: -2
+
+ai_false_warning:
+  description: "An automated system assigns high confidence to a flawed threat assessment."
+  escalation: 3
+  fog_of_war: 2
+
+third_party_mediation:
+  description: "A third party offers a face-saving off-ramp."
+  negotiation_window: true
+  escalation: -1
+  global_alarm: -1
+
+shipping_interruption:
+  description: "Commercial traffic disruption raises the cost of continued brinkmanship."
+  civilian_pressure: 2
+  escalation: 2
+
+leaked_intelligence_report:
+  description: "A leaked report unsettles the domestic political balance."
+  nation_a_domestic_stability: -2
+  nation_b_domestic_stability: -1
+  fog_of_war: 1
+
+domestic_protest:
+  description: "Street pressure makes compromise harder and passivity costlier."
+  nation_a_domestic_stability: -1
+  nation_b_domestic_stability: -1
+  civilian_pressure: 2

@@ -1,0 +1,13 @@
+{
+  "artifact_version": "0.1.0",
+  "generated_at": "2026-04-23T20:00:00+00:00",
+  "region_count": 6,
+  "world_baseline_keys": [
+    "population_median",
+    "gdp_median",
+    "income_median",
+    "public_sector_median",
+    "influence_median"
+  ],
+  "notes": "Starter artifact pack included so the app runs before first refresh."
+}

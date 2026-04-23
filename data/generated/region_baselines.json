@@ -1,0 +1,44 @@
+{
+  "The North Pacific": {
+    "population_median": 780,
+    "gdp_median": 26000,
+    "income_median": 46000,
+    "public_sector_median": 41,
+    "influence_median": 7
+  },
+  "The Pacific": {
+    "population_median": 620,
+    "gdp_median": 23000,
+    "income_median": 40000,
+    "public_sector_median": 42,
+    "influence_median": 6
+  },
+  "The South Pacific": {
+    "population_median": 470,
+    "gdp_median": 17000,
+    "income_median": 33000,
+    "public_sector_median": 44,
+    "influence_median": 5
+  },
+  "Europeia": {
+    "population_median": 900,
+    "gdp_median": 35000,
+    "income_median": 55000,
+    "public_sector_median": 46,
+    "influence_median": 6
+  },
+  "The Rejected Realms": {
+    "population_median": 140,
+    "gdp_median": 9000,
+    "income_median": 20000,
+    "public_sector_median": 43,
+    "influence_median": 3
+  },
+  "Unknown": {
+    "population_median": 500,
+    "gdp_median": 15000,
+    "income_median": 30000,
+    "public_sector_median": 45,
+    "influence_median": 5
+  }
+}

@@ -1,0 +1,49 @@
+hold_position:
+  label: "Hold position"
+  effects:
+    escalation: -1
+    actor_domestic_stability: 0.5
+
+mobilize_forces:
+  label: "Mobilize forces"
+  effects:
+    actor_mobilization_capacity: 2
+    escalation: 4
+    global_alarm: 2
+    civilian_pressure: 1
+
+issue_deterrent_warning:
+  label: "Issue deterrent warning"
+  effects:
+    escalation: 2
+    global_alarm: 2
+    actor_international_support: 1
+
+seek_negotiation:
+  label: "Seek negotiation"
+  effects:
+    escalation: -3
+    actor_international_support: 2
+    actor_domestic_stability: -1
+    negotiation_window: true
+
+apply_economic_pressure:
+  label: "Apply economic pressure"
+  effects:
+    opponent_economic_resilience: -2
+    global_alarm: 1
+    actor_international_support: -0.5
+
+conduct_information_campaign:
+  label: "Conduct information campaign"
+  effects:
+    actor_domestic_stability: 1
+    fog_of_war: 1
+    opponent_international_support: -0.5
+
+limited_covert_pressure:
+  label: "Limited covert pressure"
+  effects:
+    opponent_domestic_stability: -1.5
+    fog_of_war: 3
+    escalation: 3

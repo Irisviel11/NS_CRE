@@ -1,0 +1,64 @@
+Border Clash:
+  description: "A patrol incident on a disputed frontier drives a tense but still containable security spiral."
+  turns: 10
+  initial_state:
+    escalation: 24
+    fog_of_war: 18
+    civilian_pressure: 16
+    global_alarm: 14
+    negotiation_window: true
+  nation_modifiers:
+    mobilization_capacity: 2
+  event_bias: [border_incident, false_radar_alert, ally_expresses_concern, ceasefire_proposal]
+
+Naval Standoff:
+  description: "A contested shipping corridor turns routine signaling into a dangerous maritime credibility test."
+  turns: 10
+  initial_state:
+    escalation: 30
+    fog_of_war: 22
+    civilian_pressure: 18
+    global_alarm: 28
+    negotiation_window: true
+  nation_modifiers:
+    international_support: 2
+  event_bias: [shipping_interruption, market_panic, ally_expresses_concern, ceasefire_proposal]
+
+False Warning Crisis:
+  description: "Machine-assisted alerts and uncertain intelligence compress leader reaction time and magnify overconfidence risk."
+  turns: 10
+  initial_state:
+    escalation: 26
+    fog_of_war: 42
+    civilian_pressure: 14
+    global_alarm: 22
+    negotiation_window: false
+  nation_modifiers:
+    ai_reliance: 6
+  event_bias: [false_radar_alert, ai_false_warning, communication_blackout, ceasefire_proposal]
+
+Economic Coercion Spiral:
+  description: "Retaliatory sanctions, capital flight, and domestic pain destabilize both sides before anyone secures a clean edge."
+  turns: 10
+  initial_state:
+    escalation: 22
+    fog_of_war: 16
+    civilian_pressure: 28
+    global_alarm: 20
+    negotiation_window: true
+  nation_modifiers:
+    economic_resilience: -2
+  event_bias: [market_panic, domestic_protest, refugee_surge, third_party_mediation]
+
+Negotiation Under Pressure:
+  description: "Both governments face intense domestic costs, making compromise necessary but politically humiliating."
+  turns: 10
+  initial_state:
+    escalation: 20
+    fog_of_war: 14
+    civilian_pressure: 34
+    global_alarm: 18
+    negotiation_window: true
+  nation_modifiers:
+    domestic_stability: -4
+  event_bias: [domestic_protest, leaked_intelligence_report, third_party_mediation, ceasefire_proposal]
